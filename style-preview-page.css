@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+.invoice-card {
+    max-width: 700px;
+    background: #fff;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+.totals {
+    margin-top: 20px;
+    text-align: right;
+}
+
+button {
+    margin-top: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+
+/* ------------------------------------------------ */

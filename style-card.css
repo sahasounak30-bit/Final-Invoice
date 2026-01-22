@@ -1,0 +1,203 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PAGE */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+/* INVOICE CARD */
+.invoice-card {
+    max-width: 900px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------------- TOP SECTION ---------------- */
+.top-section {
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.top-section h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* ABOUT */
+.about {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* MARKING */
+.marking {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+#brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+/* CERTIFICATE TEXT */
+.certificat-text {
+    margin-top: 15px;
+}
+
+.certificat-text p:first-child {
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.certificat-text p:last-child {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* ---------------- MAIN SECTION ---------------- */
+.main-section {
+    margin-top: 25px;
+}
+
+/* CLIENT */
+.client {
+    font-size: 14px;
+}
+
+/* CLIENT NAME */
+.client-name,
+.clitnt-address {
+    padding: 10px 0px;
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.client-name>p,
+.clitnt-address>p {
+    width: 70px;
+}
+
+.name,
+.address {
+    width: 100%;
+    border-bottom: solid 2px #55555542;
+}
+
+/* TABLE */
+.items-table {
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+thead {
+    background-color: #f0f0f0;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    font-weight: 600;
+}
+
+/* DATE SECTION */
+.date-container {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.start-date,
+.closeing-date {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+/* ---------------- FOOTER SECTION ---------------- */
+.footer-section {
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+/* DECLARATION */
+.declaration p:first-child {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.declaration p:last-child {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* STAMP & SIGNATURE */
+.stamp-sing {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+    height: 80px;
+    border-top: 1px dashed #aaa;
+    padding-top: 10px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* PRINT FRIENDLY */
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+
+    .invoice-card {
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
+
+
+/* -------------navbar----------- */
+.nav-perview-container {
+    margin-top: 20px;
+    gap: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
